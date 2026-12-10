@@ -6,11 +6,11 @@ import java.sql.PreparedStatement;
 import java.sql.SQLException;
 
 public class ConnectionFactory {
-    private static final String DB_URL_LOCAL = "jdbc:mysql://localhost:3307/supermercado_isa_yuri?useSSL=false&allowPublicKeyRetrieval=true&useUnicode=true&characterEncoding=UTF-8&serverTimezone=America/Sao_Paulo";
+    private static final String DB_URL_LOCAL = "jdbc:mysql://mysqlyuri-supermarketcontrol.c.aivencloud.com:14940/supermercado_isa_yuri?sslMode=REQUIRED&serverTimezone=America/Sao_Paulo";
     private static final String DB_DRIVER = "com.mysql.cj.jdbc.Driver";
     private static final String DB_URL = env("DB_URL", DB_URL_LOCAL);
-    private static final String DB_USER = env("DB_USER", "root");
-    private static final String DB_PASSWORD = env("DB_PASSWORD", "1234");
+    private static final String DB_USER = env("DB_USER", "avnadmin");
+    private static final String DB_PASSWORD = env("DB_PASSWORD", "AVNS_sR6Belp84BbgYHnBPI9");
 
     // Usa a variavel de ambiente (Render) ou o valor local quando nao existir
     private static String env(String nome, String padrao) {
